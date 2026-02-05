@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>技能実習生 お手続き一覧</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>技能実習生 お手続き一覧</h1>
+        
+        <div class="input-section">
+            <div class="group-input">
+                <label for="group-name">入国グループ名称：</label>
+                <input type="text" id="group-name" placeholder="例：2025年度第1グループ">
+            </div>
+
+            <div id="trainee-inputs">
+                <!-- 技能実習生の入力欄（最大10人分） -->
+            </div>
+
+            <button id="add-trainee-btn" class="secondary-btn">実習生を追加 <span id="trainee-count">(1/10)</span></button>
+            
+            <button id="process-btn" class="primary-btn">処理開始</button>
+        </div>
+
+        <div id="result-section" class="result-section" style="display: none;">
+            <h2>手続き一覧</h2>
+            <div id="result-content"></div>
+            <div id="output-date" class="output-date"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
